@@ -1,0 +1,76 @@
+ body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.quiz-container {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    padding: 30px;
+    border-radius: 15px;
+    width: 420px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.progress-bar {
+    background: rgba(255,255,255,0.2);
+    border-radius: 20px;
+    height: 10px;
+    margin-bottom: 15px;
+}
+
+#progress {
+    height: 10px;
+    width: 0%;
+    background: #00f2fe;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.timer {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.option {
+    display: block;
+    background: rgba(255,255,255,0.3);
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.option:hover {
+    background: rgba(255,255,255,0.4);
+}
+
+.correct {
+    background-color: #2ecc71 !important;
+}
+
+.wrong {
+    background-color: #e74c3c !important;
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    border: none;
+    background: #00f2fe;
+    color: black;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #00c6ff;
+}
